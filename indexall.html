@@ -1,0 +1,347 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <title>Football Blog Post</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }body {
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+header {
+  background-color: #0f172a;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.menu-toggle {
+  display: block;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 250px;
+  height: 100%;
+  background-color: #1e293b;
+  color: white;
+  padding: 2rem 1rem;
+  transition: left 0.3s ease;
+  z-index: 999;
+}
+
+.sidebar.open {
+  left: 0;
+}
+
+.sidebar a {
+  display: block;
+  margin-bottom: 1rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: none;
+  z-index: 998;
+}
+
+.overlay.active {
+  display: block;
+}
+
+.content {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.featured-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.post-title {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.meta {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin-bottom: 2rem;
+}
+
+.post-body {
+  line-height: 1.7;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.social-share a {
+  margin-right: 10px;
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.author-bio {
+  background-color: #e2e8f0;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.related-posts {
+  margin-top: 2rem;
+}
+
+.related-posts h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.related-posts ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer {
+  background-color: #0f172a;
+  color: white;
+  padding: 2rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer a {
+  color: white;
+  margin-right: 1rem;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .content {
+    padding: 1rem;
+  }
+}
+p{
+   margin-top:30px;
+   margin-bottom:30px;
+}
+  </style>
+</head>
+<body>
+  <div class="overlay" id="overlay"></div>
+  <header>
+    <div class="logo">FootyTips</div>
+    <div class="menu-toggle" onclick="toggleSidebar()">☰</div>
+  </header>  <nav class="sidebar" id="sidebar">
+    <a href="#">Home</a>
+    <a href="#">Predictions</a>
+    <a href="#">Betting Tips</a>
+    <a href="#">Fantasy</a>
+    <a href="#">News</a>
+    <a href="#">Live Scores</a>
+    <a href="#">Forum</a>
+    <a href="#">About Us</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Disclaimer</a>
+  </nav>  <main class="content">
+    <img src="i.jpg" alt="Featured" class="featured-img" />
+    <h1 class="post-title">Pele Ranked 4th in FourFourTwo's List of the 100 Greatest Footballers in History</h1>
+    <p class="meta"><a href="bio-Vagan-neil.html"style="text-decoration:none;color:#8A2BE2;font-size:16px;">By John Doe</a> | August 1, 2025</p><div class="post-body">
+  <p>The world of football is buzzing again. While choosing the greatest footballer of all time is already a heated debate among fans and experts, imagine ranking the top 100 players in history, one by one, based on legacy and greatness.
+</p>
+<div style="width:300px;height:outo;background:linear-gradient(135deg,#111,#222);color:#fff;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,0.5);padding:20px;box-sizing:border-box;font-family:sans-serif;position:relative;overflow:hidden;cursor:pointer;" onclick="window.open('https://your-affiliate-link.com', '_blank')">
+  
+  <!-- Highlight / Sale Label -->
+  <div style="position:absolute;top:15px;left:-30px;background:#ff3b3b;color:#fff;padding:5px 40px;font-size:14px;transform:rotate(-45deg);font-weight:bold;box-shadow:0 2px 8px rgba(0,0,0,0.3);">
+    SALE
+  </div>
+
+  <!-- Image of boots -->
+  <img src="lo.jpg" alt="Football Boots" style="width:100%;height:100%;border-radius:6px;margin-top:30px;">
+
+  <!-- Offer details -->
+  <div style="text-align:center;margin-top:10px;">
+    <h3 style="font-size:18px;margin:10px 0;color:#00e676;">Top-Quality Football Boots</h3>
+    <p style="font-size:14px;margin:0;">Now from just <strong>$49.99</strong></p>
+  </div>
+
+  <!-- CTA Button -->
+  <a href="https://your-affiliate-link.com" style="display:inline-block;margin-top:15px;background:#ff9800;color:#fff;padding:10px 22px;text-decoration:none;border-radius:30px;font-weight:bold;font-size:15px;transition:background 0.3s;" onmouseover="this.style.background='#fb8c00'" onmouseout="this.style.background='#ff9800'">
+    Shop Now →
+  </a>
+
+</div>
+  <p>That’s exactly what the renowned British magazine FourFourTwo did in a special feature listing <a href="https://www.fourfourtwo.com/features/ranked-the-100-best-football-players-of-all-time">the 100 greatest football players of all time. </a>The countdown-style article gives a short biography for each player and explains why they earned their spot.
+</p>
+
+ 
+
+  
+
+  
+
+  
+
+<h2>Messi Crowned Greatest Footballer Ever — Pelé Only Fourth</h2>
+
+<p>At the center of the ranking’s controversy is the top spot. The magazine named Lionel Messi the greatest footballer of all time, followed by fellow Argentinian legend Diego Maradona and Portugal’s Cristiano Ronaldo. Brazil’s Pelé, widely known as "The King," was ranked only fourth.
+</p><p>
+Rounding out the top 10 are Zinedine Zidane, Johan Cruyff, George Best, Franz Beckenbauer, Ferenc Puskás, and Brazil’s Ronaldo Nazário.
+</p><p>
+FourFourTwo justified Messi’s top position by calling him a “messianic figure” and stating that his brilliance will be difficult to fully capture in history books.</p>
+
+<blockquote style="border-left: 4px solid #ccc; margin: 20px; padding: 10px 20px; font-style: italic; color: #555;">
+  "In 20 years, young football fans will read about a messianic figure whose brilliance dazzled the world, shattered records, and ushered in an era of dominance," wrote the magazine.
+
+
+</blockquote>
+
+<h2>Ronaldo Closes Out the Top 10 — But Where’s Neymar?
+</h2>
+<p>With two World Cup titles and three FIFA World Player of the Year awards, Ronaldo Nazário claimed the 10th spot. Once the all-time top scorer in World Cup history until Miroslav Klose overtook him in 2014, Ronaldo’s legacy as a football legend is undisputed.
+</p>
+
+<blockquote style="border-left: 4px solid #ccc; margin: 20px; padding: 10px 20px; font-style: italic; color: #555;">
+    “The place of the toothy bald kid among modern football’s greatest names is now guaranteed,” the article said.
+    
+    
+    </blockquote>
+    
+    
+    <p>Surprisingly, Neymar was left off the list entirely — despite being Brazil’s biggest hope for a sixth World Cup title in 2022. The list is largely dominated by retired legends, including Brazilian greats like Garrincha, Zico, Sócrates, and Dani Alves.
+</p>
+
+
+<h2>Full Top 10: Greatest Footballers of All Time (According to FourFourTwo)</h2>
+
+
+
+<ol>
+<div style="width:300px;height:250px; margin -bottom:80px;background:linear-gradient(135deg,#1f1f1f,#343434);color:#fff;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.4);display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:20px;box-sizing:border-box;font-family:sans-serif;position:relative;overflow:hidden;cursor:pointer;" onclick="window.open('https://your-affiliate-link.com', '_blank')">
+  
+  <!-- Badge / Top Label -->
+  <div style="background:#FFD700;color:#000;padding:5px 12px;border-radius:5px;font-weight:bold;font-size:14px;">
+    💸 Bet Now & Win Big!
+  </div>
+
+  <!-- Main Offer -->
+  <div style="text-align:center;">
+    <h2 style="font-size:22px;margin:15px 0 5px 0;color:#00ffcc;">100% Bonus</h2>
+    <p style="font-size:16px;margin:0;">On your first deposit up to <strong>$300</strong></p>
+  </div>
+
+  <!-- CTA Button -->
+  <a href="https://your-affiliate-link.com" style="background:#e91e63;color:#fff;padding:12px 25px;margin-top:15px;text-decoration:none;border-radius:30px;font-weight:bold;font-size:16px;box-shadow:0 4px 10px rgba(0,0,0,0.3);transition:background 0.3s ease-in-out;" onmouseover="this.style.background='#d81b60'" onmouseout="this.style.background='#e91e63'">
+    CLAIM BONUS →
+  </a>
+
+</div>
+<li>Lionel Messi </li><li>
+
+
+ Diego Maradona 
+</li><li>
+
+Cristiano Ronaldo 
+</li><li>
+
+Pelé 
+</li><li>
+
+ Zinedine Zidane 
+
+</li><li>
+Johan Cruyff 
+
+</li><li>
+ George Best 
+
+</li><li>
+Franz Beckenbauer 
+</li><li>
+
+ Ferenc Puskás 
+
+</li><li>
+ Ronaldo Nazário 
+</li></ol>
+</div>
+
+<div class="social-share">
+  <strong>Share:</strong>
+  <a href="#">Facebook</a>
+  <a href="#">Twitter</a>
+  <a href="#">WhatsApp</a>
+</div>
+
+<div class="author-bio">
+  <strong>About the Author:</strong>
+  <p>John Doe is a sports analyst and football enthusiast with over 10 years of experience in betting insights and match predictions.</p>
+</div>
+
+<div class="related-posts">
+  <h3>Related Posts</h3>
+  <ul>
+    <li><a href="#">How to Win Big with Combo Bets</a></li>
+    <li><a href="#">Best Underdog Teams to Watch</a></li>
+    <li><a href="#">What Bookies Don’t Tell Your you Jaja and</a></li>
+  </ul>
+</div>
+
+  </main>  <footer class="footer">
+    <div>
+      <a href="#">Disclaimer</a>
+      <a href="#">Terms of Use</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">About</a>
+    </div>
+    <div>&copy; 2025 FootyTips. All rights reserved.</div>
+  </footer>  <script>
+    function toggleSidebar() {
+      const sidebar = document.getElementById('sidebar');
+      const overlay = document.getElementById('overlay');
+      sidebar.classList.toggle('open');
+      overlay.classList.toggle('active');
+    }
+
+    document.getElementById('overlay').addEventListener('click', () => {
+      document.getElementById('sidebar').classList.remove('open');
+      document.getElementById('overlay').classList.remove('active');
+    });
+  </script></body>
+</html>
